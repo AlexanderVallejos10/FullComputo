@@ -1,0 +1,70 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e2ecff 50%, #fdfbfb 100%);
+    min-height: 100vh;
+}
+
+.navbar-gradient {
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+}
+
+.card-elevated {
+    border-radius: 18px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-elevated:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+.btn-animated {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    border-radius: 999px;
+}
+
+.btn-animated:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.btn-animated:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+}
+
+.form-floating > label {
+    color: #6c757d;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.06);
+}
+
+.badge-stock-low {
+    background-color: #ff6b6b;
+}
+
+.badge-stock-ok {
+    background-color: #51cf66;
+}
+
+.search-input {
+    border-radius: 999px;
+}
+
+.pill-section-title {
+    display: inline-block;
+    background: rgba(0, 123, 255, 0.08);
+    color: #0d6efd;
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
